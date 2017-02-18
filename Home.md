@@ -1,4 +1,5 @@
 This ROS package provides standard messages for RoboCup Soccer.
+It is still under construction and will be released in April or Mai 2017.
 
 The goal is to improve the exchange between different teams and to easy the start for new teams.
 
