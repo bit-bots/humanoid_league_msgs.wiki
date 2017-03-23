@@ -8,4 +8,6 @@ No complete architecture is proposed, only the messages. Every team is free to d
 To give an idea how the messages should be used, a proposed architecture is shown below.
 
 If you want to change any of the messages, please make a pull request or write an issue.
+
+This image is maybe not up to date. The latest version is available at http://data.bit-bots.de/architektur.png
 ![Architecture](http://data.bit-bots.de/architektur.png)
