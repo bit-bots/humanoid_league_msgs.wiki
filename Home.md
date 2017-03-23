@@ -9,4 +9,4 @@ To give an idea how the messages should be used, a proposed architecture is show
 
 If you want to change any of the messages, please make a pull request or write an issue.
 
-![](http://data.bit-bots.de/architektur.png)
+![](http://data.bit-bots.de/architektur.png) 
