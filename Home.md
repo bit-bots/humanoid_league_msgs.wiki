@@ -1,13 +1,14 @@
-This ROS package provides standard messages for RoboCup Soccer.
-It is still under construction and will be released in April or Mai 2017.
+This ROS package provides standard messages for RoboCup Soccer. The links to the compatible packages are listed below.
 
-The goal is to improve the exchange between different teams and to easy the start for new teams.
+The goal is to improve the exchange between different teams and to ease the start for new teams into the league.
 
 No complete architecture is proposed, only the messages. Every team is free to design the architecture as they like.
 
-To give an idea how the messages should be used, a proposed architecture is shown below.
+For more detailed information please have a look at this master's [thesis](https://tams.informatik.uni-hamburg.de/publications/2017/MSc_Marc_Bestmann.pdf).
 
 If you want to change any of the messages, please make a pull request or write an issue.
 
-This image is maybe not up to date. The latest version is available at http://data.bit-bots.de/architektur.png
-![Architecture](http://data.bit-bots.de/architektur.png)
+Further sources:
+Visualization tools: github.com/bit-bots/humanoid_league_visualization
+Utility packages: github.com/bit-bots/humanoid_league_misc
+RoboCup packages (Hamburg Bit-Bots): https://github.com/bit-bots
