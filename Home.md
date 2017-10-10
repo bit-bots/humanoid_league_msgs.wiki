@@ -9,6 +9,6 @@ For more detailed information please have a look at this master's [thesis](https
 If you want to change any of the messages, please make a pull request or write an issue.
 
 Further sources:
-Visualization tools: github.com/bit-bots/humanoid_league_visualization
-Utility packages: github.com/bit-bots/humanoid_league_misc
+Visualization tools: https://github.com/bit-bots/humanoid_league_visualization
+Utility packages: https://github.com/bit-bots/humanoid_league_misc
 RoboCup packages (Hamburg Bit-Bots): https://github.com/bit-bots
