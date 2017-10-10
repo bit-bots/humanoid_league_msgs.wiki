@@ -10,5 +10,7 @@ If you want to change any of the messages, please make a pull request or write a
 
 Further sources:
 Visualization tools: https://github.com/bit-bots/humanoid_league_visualization
+
 Utility packages: https://github.com/bit-bots/humanoid_league_misc
+
 RoboCup packages (Hamburg Bit-Bots): https://github.com/bit-bots
